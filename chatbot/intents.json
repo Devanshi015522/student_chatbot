@@ -1,0 +1,154 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "good afternoon", "is anyone there", "hey there", "greetings"],
+      "responses": ["Hello! I'm your Student Support Assistant. How can I help you today?", "Hi there! Ask me about admissions, fees, exams, library, hostel, or results."]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you later", "see you", "talk to you later", "thanks bye"],
+      "responses": ["Goodbye! Feel free to come back if you have more questions.", "Take care! Good luck with your studies."]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thanks", "thank you", "that helps", "thanks a lot", "awesome thanks", "thank you so much"],
+      "responses": ["You're welcome!", "Happy to help! Anything else you'd like to know?"]
+    },
+    {
+      "tag": "admissions",
+      "patterns": [
+        "how do I apply for admission",
+        "what is the admission process",
+        "when does admission start",
+        "admission deadline",
+        "how to get admission in college",
+        "eligibility for admission",
+        "documents required for admission",
+        "admission form"
+      ],
+      "responses": [
+        "Admissions open in June each year. You can apply online through the college admission portal by submitting your marksheets, ID proof, and passport-size photo. The last date to apply is usually July 31st.",
+        "To apply for admission, visit the official admission portal, fill in your personal and academic details, upload the required documents, and pay the application fee before the deadline."
+      ]
+    },
+    {
+      "tag": "fees",
+      "patterns": [
+        "what is the fee structure",
+        "how much is the tuition fee",
+        "how do I pay fees",
+        "fee payment deadline",
+        "is there a scholarship",
+        "fee installment",
+        "late fee fine",
+        "hostel fee"
+      ],
+      "responses": [
+        "Fee details vary by course and are listed on the college website under 'Fee Structure'. Fees can be paid online via the student portal using net banking, UPI, or card. Installment options are available for eligible students.",
+        "You can check and pay your fees through the Student Portal > Fee Payment section. Scholarships are available for eligible students based on merit or income criteria — check the Scholarship Cell page for details."
+      ]
+    },
+    {
+      "tag": "exams",
+      "patterns": [
+        "when is the exam",
+        "exam schedule",
+        "exam timetable",
+        "how to apply for exam form",
+        "exam fee",
+        "revaluation process",
+        "supplementary exam",
+        "hall ticket download"
+      ],
+      "responses": [
+        "The exam timetable is published on the college website and student portal at least 2 weeks before exams begin. You can download your hall ticket from the portal once the exam form is submitted.",
+        "For revaluation, submit a request through the Exam Cell within 7 days of result declaration, along with the revaluation fee."
+      ]
+    },
+    {
+      "tag": "library",
+      "patterns": [
+        "library timings",
+        "how to issue a book",
+        "library card",
+        "library fine",
+        "renew library book",
+        "e-library access",
+        "library rules"
+      ],
+      "responses": [
+        "The library is open from 8 AM to 8 PM on weekdays and 9 AM to 5 PM on weekends. You can issue up to 3 books at a time using your student library card, valid for 15 days with renewal options.",
+        "You can access the e-library resources through the student portal using your college login credentials."
+      ]
+    },
+    {
+      "tag": "hostel",
+      "patterns": [
+        "hostel admission",
+        "hostel rules",
+        "hostel fee",
+        "how to apply for hostel",
+        "hostel room allotment",
+        "mess timings",
+        "hostel facilities"
+      ],
+      "responses": [
+        "Hostel applications open along with admissions. Rooms are allotted on a first-come-first-serve basis based on distance from home and availability. Contact the Hostel Warden's office for more details.",
+        "Mess timings are 7:30-9:30 AM (breakfast), 12:30-2:30 PM (lunch), and 7:30-9:30 PM (dinner)."
+      ]
+    },
+    {
+      "tag": "results",
+      "patterns": [
+        "when will results be declared",
+        "how to check my result",
+        "result not showing",
+        "grade card download",
+        "cgpa calculation",
+        "backlog result"
+      ],
+      "responses": [
+        "Results are usually declared within 30 days of the exam completion. You can check your result on the student portal under 'Results' using your roll number.",
+        "If your result isn't showing, please contact the Exam Cell with your roll number and registered email ID."
+      ]
+    },
+    {
+      "tag": "complaint",
+      "patterns": [
+        "I want to file a complaint",
+        "how to raise a grievance",
+        "complaint about faculty",
+        "report an issue",
+        "raise a ticket",
+        "anti-ragging complaint"
+      ],
+      "responses": [
+        "You can file a complaint through the 'Grievance Redressal' section of the student portal, or email support@college.edu with details. Anti-ragging complaints can also be reported anonymously via the helpline.",
+        "I've noted that you'd like to raise a complaint. Please use the Grievance Redressal Cell on the student portal for a formal, tracked response."
+      ]
+    },
+    {
+      "tag": "contact_human",
+      "patterns": [
+        "talk to a human",
+        "connect me to student support staff",
+        "I need to speak to someone",
+        "this isn't helping",
+        "escalate my issue",
+        "contact the admin office"
+      ],
+      "responses": [
+        "I understand — I'll connect you with the Student Support Office. You can reach them at support@college.edu or call +91-XXXX-XXXXXX (Mon-Fri, 9 AM-5 PM)."
+      ]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [],
+      "responses": [
+        "I'm not sure I understood that. Could you rephrase, or ask about admissions, fees, exams, library, hostel, results, or complaints?",
+        "Sorry, I didn't quite catch that. Try asking about admissions, fees, exam schedule, library, hostel, or results — or type 'talk to a human' to reach staff."
+      ]
+    }
+  ]
+}

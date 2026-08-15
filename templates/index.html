@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Campus Helpdesk — Student Support Assistant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="board">
+  <!-- Left: noticeboard / topic directory -->
+  <aside class="noticeboard">
+    <div class="board-header">
+      <span class="pin"></span>
+      <h1>Campus<br>Helpdesk</h1>
+    </div>
+    <p class="board-sub">Student Support Assistant — ask about anything below, or type your own question.</p>
+
+    <div class="topics" id="topics">
+      <button class="topic-chip" data-q="What is the admission process?">🎓 Admissions</button>
+      <button class="topic-chip" data-q="What is the fee structure?">💳 Fees</button>
+      <button class="topic-chip" data-q="When is the exam timetable released?">📝 Exams</button>
+      <button class="topic-chip" data-q="What are the library timings?">📚 Library</button>
+      <button class="topic-chip" data-q="How do I apply for hostel?">🏠 Hostel</button>
+      <button class="topic-chip" data-q="How can I check my result?">📊 Results</button>
+      <button class="topic-chip" data-q="I want to file a complaint">📢 Complaints</button>
+      <button class="topic-chip" data-q="I need to speak to a human">🙋 Talk to Staff</button>
+    </div>
+
+    <div class="board-footer">
+      <span class="status-dot"></span> Assistant online
+    </div>
+  </aside>
+
+  <!-- Right: chat -->
+  <main class="chat-panel">
+    <header class="chat-topbar">
+      <div class="topbar-title">
+        <span class="status-dot"></span>
+        <span>Student Support Assistant</span>
+      </div>
+      <span class="topbar-tag" id="lastIntent">tag: —</span>
+    </header>
+
+    <div class="messages" id="messages">
+      <div class="msg bot">
+        <div class="bubble">
+          Hello! I'm your Student Support Assistant. Ask me about admissions, fees, exams, library, hostel, results, or complaints — or pick a topic from the noticeboard.
+        </div>
+      </div>
+    </div>
+
+    <form class="composer" id="composer" autocomplete="off">
+      <input type="text" id="userInput" placeholder="Type your question…" autocomplete="off" />
+      <button type="submit" aria-label="Send">Send</button>
+    </form>
+  </main>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
